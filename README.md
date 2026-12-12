@@ -1,6 +1,6 @@
 # Genome Assembly CPU Benchmarking
 
-A repaired version of the uploaded Montse genome project. This implementation benchmarks CPU allocations, runs Hifiasm, extracts contig FASTA files, summarizes runtime and allocation cost, calculates basic assembly statistics, creates plots, and generates a PDF report.
+This implementation benchmarks CPU allocations, runs Hifiasm, extracts contig FASTA files, summarizes runtime and allocation cost, calculates basic assembly statistics, creates plots, and generates a PDF report.
 
 **Status:** locally checked using small fixtures and simulated external tools. Real Hifiasm, Slurm, BBMap/samtools, and FCS container execution must be verified on Atlas. No sequencing data or real benchmark results were included in the upload.
 
