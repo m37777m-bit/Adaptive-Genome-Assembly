@@ -1,0 +1,5 @@
+# Python 3.10+; external HPC tools are installed separately.
+pandas>=2.0,<3
+matplotlib>=3.7,<4
+reportlab>=4,<5
+numpy>=1.24,<3

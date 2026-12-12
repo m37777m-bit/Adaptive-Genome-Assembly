@@ -1,0 +1,19 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python_packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "reportlab": "4.4.9"
+  },
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "external_tools": {
+    "hifiasm": null,
+    "sbatch": null,
+    "samtools": null,
+    "bbmap.sh": null,
+    "apptainer": null
+  },
+  "test_method": "Synthetic fixtures and simulated external executables; not a biological benchmark."
+}

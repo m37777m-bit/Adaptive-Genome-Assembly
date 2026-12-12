@@ -1,0 +1,29 @@
+test_allocation_mismatch (test_workflow.WorkflowTests.test_allocation_mismatch) ... ok
+test_bad_fasta (test_workflow.WorkflowTests.test_bad_fasta) ... ok
+test_csv_headered_and_headerless (test_workflow.WorkflowTests.test_csv_headered_and_headerless) ... ok
+test_csv_invalid_values (test_workflow.WorkflowTests.test_csv_invalid_values) ... ok
+test_efficiency_uses_four_core_baseline (test_workflow.WorkflowTests.test_efficiency_uses_four_core_baseline) ... ok
+test_empty_fasta (test_workflow.WorkflowTests.test_empty_fasta) ... ok
+test_expected_run_collection_must_be_complete (test_workflow.WorkflowTests.test_expected_run_collection_must_be_complete) ... ok
+test_failed_assembly_excluded (test_workflow.WorkflowTests.test_failed_assembly_excluded) ... ok
+test_fasta_weighted_case_insensitive_gc (test_workflow.WorkflowTests.test_fasta_weighted_case_insensitive_gc) ... ok
+test_fcs_simulated_arguments_and_failure (test_workflow.WorkflowTests.test_fcs_simulated_arguments_and_failure) ... ok
+test_filter_invalid_and_truncated (test_workflow.WorkflowTests.test_filter_invalid_and_truncated) ... ok
+test_filter_missing_input_does_not_truncate (test_workflow.WorkflowTests.test_filter_missing_input_does_not_truncate) ... ok
+test_filter_refuses_existing_output (test_workflow.WorkflowTests.test_filter_refuses_existing_output) ... ok
+test_filter_valid_identifiers (test_workflow.WorkflowTests.test_filter_valid_identifiers) ... ok
+test_gzip_fasta (test_workflow.WorkflowTests.test_gzip_fasta) ... ok
+test_mapping_failure_stops_before_samtools (test_workflow.WorkflowTests.test_mapping_failure_stops_before_samtools) ... ok
+test_mixed_datasets_rejected (test_workflow.WorkflowTests.test_mixed_datasets_rejected) ... ok
+test_plot_metrics_and_compatibility_report (test_workflow.WorkflowTests.test_plot_metrics_and_compatibility_report) ... ok
+test_refuses_cached_run (test_workflow.WorkflowTests.test_refuses_cached_run) ... ok
+test_repeated_runtimes_use_median (test_workflow.WorkflowTests.test_repeated_runtimes_use_median) ... ok
+test_shell_syntax_and_imports (test_workflow.WorkflowTests.test_shell_syntax_and_imports) ... ok
+test_simulated_assembly_analysis_pdf (test_workflow.WorkflowTests.test_simulated_assembly_analysis_pdf) ... ok
+test_submit_requests_all_cpu_counts (test_workflow.WorkflowTests.test_submit_requests_all_cpu_counts) ... ok
+test_success_without_contigs_is_failure (test_workflow.WorkflowTests.test_success_without_contigs_is_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 6.559s
+
+OK
